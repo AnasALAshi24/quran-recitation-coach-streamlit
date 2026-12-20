@@ -5,5 +5,7 @@ quran-transcript==0.6.1
 torch==2.7.1+cpu
 torchaudio==2.7.1+cpu
 quran-muaalem[engine]==0.2.2
+# quran-muaalem 0.2.2 uses Form(enum=...), removed in FastAPI 0.155.
+fastapi==0.141.1
 transformers==4.55.4
 librosa==0.11.0
