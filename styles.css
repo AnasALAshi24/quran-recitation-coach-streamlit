@@ -1,0 +1,223 @@
+/* The global palette lives in .streamlit/config.toml. These styles are only
+   for the Mushaf surface and the semantic, exact-glyph feedback overlays. */
+
+.app-intro {
+  direction: rtl;
+  text-align: right;
+  margin: 0.2rem 0 1rem;
+}
+
+.app-intro h1 {
+  color: #174f3e;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  letter-spacing: -0.035em;
+  margin: 0;
+}
+
+.app-intro p {
+  color: #657068;
+  margin: 0.25rem 0 0;
+}
+
+.mushaf-wrap {
+  direction: rtl;
+  margin: 0 auto 1rem;
+  max-width: 920px;
+}
+
+.mushaf-page {
+  background:
+    radial-gradient(circle at 50% 7%, rgba(255,255,255,.94), transparent 28%),
+    linear-gradient(110deg, #fffdf6 0%, #fbf4e5 48%, #f7edd8 100%);
+  border: 1px solid #bea872;
+  box-shadow:
+    inset 0 0 0 5px #f8eed9,
+    inset 0 0 0 7px #d4bd83,
+    inset 0 0 38px rgba(112, 86, 38, .08),
+    0 18px 45px rgba(63, 48, 27, .12);
+  min-height: 430px;
+  padding: clamp(2rem, 6vw, 4rem) clamp(1.6rem, 7vw, 5rem);
+  position: relative;
+}
+
+.mushaf-page::before,
+.mushaf-page::after {
+  color: #967a40;
+  content: "۞";
+  font-size: 1.2rem;
+  position: absolute;
+  top: 1rem;
+}
+
+.mushaf-page::before { right: 1.25rem; }
+.mushaf-page::after { left: 1.25rem; }
+
+.surah-cartouche {
+  align-items: center;
+  color: #174f3e;
+  display: flex;
+  font-size: 1.05rem;
+  font-weight: 700;
+  gap: .85rem;
+  justify-content: center;
+  margin: 0 auto 1.8rem;
+  max-width: 540px;
+}
+
+.surah-cartouche::before,
+.surah-cartouche::after {
+  background: linear-gradient(90deg, transparent, #aa8e51, transparent);
+  content: "";
+  flex: 1;
+  height: 1px;
+}
+
+.mushaf-text,
+.annotated-uthmani {
+  color: #1d2621;
+  font-family: "Amiri Quran", "KFGQPC Uthmanic Script HAFS", "Noto Naskh Arabic", "Traditional Arabic", serif;
+  font-size: clamp(2rem, 4.2vw, 3.15rem);
+  line-height: 2.15;
+  text-align: justify;
+  text-align-last: center;
+}
+
+.ayah {
+  border-radius: .35rem;
+  padding: .06rem .14rem;
+}
+
+.ayah.is-selected {
+  background: rgba(18, 107, 82, .07);
+  box-shadow: 0 0 0 1px rgba(18, 107, 82, .18);
+}
+
+.ayah-marker {
+  color: #8a6c31;
+  display: inline-block;
+  font-family: "Noto Sans Arabic", sans-serif;
+  font-size: .56em;
+  margin: 0 .15em;
+  vertical-align: .16em;
+}
+
+.page-foot {
+  bottom: 1rem;
+  color: #8a7957;
+  font-size: .78rem;
+  left: 0;
+  position: absolute;
+  right: 0;
+  text-align: center;
+}
+
+.feedback-sheet {
+  background: #fffdf8;
+  border: 1px solid #d7c9aa;
+  border-radius: 18px;
+  direction: rtl;
+  padding: 1.2rem 1.4rem;
+}
+
+.annotated-uthmani {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  line-height: 2.1;
+  margin: .35rem 0;
+}
+
+/* Text color is intentionally unchanged. Shape + underline encode learner
+   errors so they remain distinct from canonical Tajweed color systems. */
+.recitation-error {
+  border-radius: .2em;
+  cursor: help;
+  padding: 0 .025em;
+  text-decoration-skip-ink: none;
+  text-underline-offset: .2em;
+}
+
+.recitation-error--normal {
+  background: rgba(165, 58, 50, .08);
+  text-decoration-color: #a53a32;
+  text-decoration-line: underline;
+  text-decoration-style: wavy;
+  text-decoration-thickness: 2px;
+}
+
+.recitation-error--tashkeel {
+  background: rgba(105, 73, 143, .08);
+  text-decoration-color: #69498f;
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-thickness: 3px;
+}
+
+.recitation-error--tajweed {
+  background: rgba(154, 91, 22, .08);
+  text-decoration-color: #9a5b16;
+  text-decoration-line: underline;
+  text-decoration-style: double;
+  text-decoration-thickness: 2px;
+}
+
+.recitation-error--unknown,
+.recitation-error--mixed {
+  background: rgba(108, 113, 108, .07);
+  text-decoration-color: #6c716c;
+  text-decoration-line: underline;
+  text-decoration-style: dashed;
+  text-decoration-thickness: 2px;
+}
+
+.feedback-legend {
+  color: #626a64;
+  direction: rtl;
+  display: flex;
+  flex-wrap: wrap;
+  font-size: .84rem;
+  gap: .55rem 1.15rem;
+  justify-content: center;
+  margin-top: .6rem;
+}
+
+.legend-swatch {
+  border-bottom-width: 2px;
+  display: inline-block;
+  margin-left: .3rem;
+  width: 1.2rem;
+}
+
+.legend-normal { border-bottom: 2px wavy #a53a32; }
+.legend-tashkeel { border-bottom: 3px dotted #69498f; }
+.legend-tajweed { border-bottom: 3px double #9a5b16; }
+
+.recitation-error--anchor {
+  border-left: 3px solid #a53a32;
+  display: inline-block;
+  height: .9em;
+  margin: 0 .08em;
+}
+
+.demo-ribbon {
+  background: #f6e9c8;
+  border: 1px solid #d8b96f;
+  border-radius: 999px;
+  color: #71531f;
+  direction: rtl;
+  display: inline-block;
+  font-size: .78rem;
+  font-weight: 700;
+  margin-bottom: .7rem;
+  padding: .25rem .7rem;
+}
+
+@media (max-width: 700px) {
+  .mushaf-page {
+    min-height: 360px;
+    padding: 2.5rem 1.2rem 3.5rem;
+  }
+  .mushaf-text,
+  .annotated-uthmani {
+    font-size: 1.85rem;
+    line-height: 2;
+  }
+}

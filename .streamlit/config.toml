@@ -1,0 +1,31 @@
+[theme]
+base = "light"
+primaryColor = "#126B52"
+backgroundColor = "#F2EBDD"
+secondaryBackgroundColor = "#FCF8EE"
+textColor = "#24362F"
+linkColor = "#126B52"
+borderColor = "#D8CBAF"
+greenColor = "#126B52"
+orangeColor = "#9A5B16"
+redColor = "#A53A32"
+grayColor = "#6C716C"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "12px"
+buttonRadius = "full"
+font = "'Noto Sans Arabic':https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap"
+headingFont = "'Noto Sans Arabic':https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@600;700&display=swap"
+
+[theme.sidebar]
+backgroundColor = "#E9E0CE"
+secondaryBackgroundColor = "#F7F0E2"
+textColor = "#24362F"
+borderColor = "#D3C5A8"
+primaryColor = "#126B52"
+
+[server]
+maxUploadSize = 10
+
+[browser]
+gatherUsageStats = false

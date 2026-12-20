@@ -1,0 +1,9 @@
+streamlit>=1.61.1,<2
+requests>=2.32,<3
+quran-transcript==0.6.1
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.7.1+cpu
+torchaudio==2.7.1+cpu
+quran-muaalem[engine]==0.2.2
+transformers==4.55.4
+librosa==0.11.0
